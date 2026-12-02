@@ -1,0 +1,5 @@
+{"P001" : {"name" : "ananya sharma", "city":"Guwahati", "age": 28, "gender":"Female", "Height":1.65, "weight":90, "bmi": 33.06,"Verdict":"Obese"},
+"P002" : {"name" : "Ravi Mehta", "city":"Mumbai", "age": 35, "gender":"Male", "Height":1.75, "weight":85, "bmi": 27.76,"Verdict":"Overweight"},
+"P003" : {"name" : "Sneha Kulkarni", "city":"Pune", "age": 22, "gender":"Female", "Height":1.6, "weight":45, "bmi": 17.58,"Verdict":"Underweight"},
+"P004" : {"name" : "Arjun Verma", "city":"Bangalore", "age": 40, "gender":"Female", "Height":1.8, "weight":95, "bmi": 29.32,"Verdict":"Overweight"},
+"P005" : {"name" : "Neha Singh", "city":"Kolkata", "age": 30, "gender":"Female", "Height":1.55, "weight":75, "bmi": 31.22,"Verdict":"Obese"}}
